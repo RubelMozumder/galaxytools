@@ -130,7 +130,7 @@ steps:
   detect:
     doc: Ask the LLM for each raw file's technique and scan mode, with quotes. Skipped unless "use llm".
     tool_id: llm_hub
-    tool_version: 2.53.0+galaxy0
+    tool_version: 2.53.0+galaxy1
     in:
       # A list of lists: Galaxy runs one job per inner list, i.e. per raw file.
       model_condition|text_context: detect_input/llm_context
@@ -194,7 +194,7 @@ steps:
   llm:
     doc: Ask the LLM to fill the empty ELN fields; one job per raw file. Skipped unless "use llm".
     tool_id: llm_hub
-    tool_version: 2.53.0+galaxy0
+    tool_version: 2.53.0+galaxy1
     in:
       model_condition|text_context: llm_input/llm_context
       model_condition|model: llm model

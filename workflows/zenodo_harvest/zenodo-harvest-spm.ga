@@ -5,7 +5,7 @@
     "annotation": "Downloads the files of a work list from Zenodo, reads each raw SPM file's header, finds its\ntechnique, builds its ELN (optionally with an LLM through LLM Hub), converts the raw files to\nNeXus with pynxtools-spm and builds the results, NOMAD project zips and logs for the\nzenodo_harvest Action of nomad-eosc-galaxy-actions.\n",
     "tags": [],
     "license": "MIT",
-    "uuid": "072594e2-4bb5-4c93-bc41-b9210d85ec4a",
+    "uuid": "78f61aa5-5113-4957-bc7f-f551cc9aded6",
     "creator": [
         {
             "name": "Rubel Mozumder",
@@ -346,7 +346,7 @@
             "when": "$(inputs.should_run)",
             "tool_state": "{\"__page__\": 0, \"model_condition\": {\"model_type\": \"multimodal\", \"image_context\": null, \"prompt\": \"Follow the instructions in the file eln_instructions.txt exactly. Use only the other context files as sources. Answer with the two YAML blocks only.\"}, \"advanced\": {\"temperature\": 0.0}}",
             "tool_id": "llm_hub",
-            "tool_version": "2.53.0+galaxy0",
+            "tool_version": "2.53.0+galaxy1",
             "position": {
                 "top": 110,
                 "left": 110
@@ -553,7 +553,7 @@
             "when": "$(inputs.should_run)",
             "tool_state": "{\"__page__\": 0, \"model_condition\": {\"model_type\": \"multimodal\", \"image_context\": null, \"prompt\": \"Follow the instructions in the file eln_instructions.txt exactly. Use only the other context files as sources. Answer with the two YAML blocks only.\"}, \"advanced\": {\"temperature\": 0.0}}",
             "tool_id": "llm_hub",
-            "tool_version": "2.53.0+galaxy0",
+            "tool_version": "2.53.0+galaxy1",
             "position": {
                 "top": 160,
                 "left": 160
