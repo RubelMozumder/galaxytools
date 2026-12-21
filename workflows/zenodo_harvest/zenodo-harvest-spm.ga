@@ -301,7 +301,7 @@
             "annotation": "Write the input of the detection job per raw file (Detection instructions, header, record and context texts).",
             "tool_state": "{\"__page__\": 0, \"stage_cond\": {\"stage\": \"detect\"}}",
             "tool_id": "nexus_llm_input",
-            "tool_version": "0.5.0",
+            "tool_version": "0.6.0",
             "position": {
                 "top": 100,
                 "left": 100
@@ -421,7 +421,7 @@
             "annotation": "Build an ELN per raw file. The technique comes from the detection answer if its quote is found, else from the header markers of the rules, else from the file extension.",
             "tool_state": "{\"__page__\": 0, \"technique\": \"auto\"}",
             "tool_id": "nexus_eln_builder",
-            "tool_version": "0.5.0",
+            "tool_version": "0.6.0",
             "position": {
                 "top": 130,
                 "left": 130
@@ -502,7 +502,7 @@
             "annotation": "Write the input of the ELN job per raw file (instructions, base ELN, header, record and context texts).",
             "tool_state": "{\"__page__\": 0, \"stage_cond\": {\"stage\": \"eln\"}}",
             "tool_id": "nexus_llm_input",
-            "tool_version": "0.5.0",
+            "tool_version": "0.6.0",
             "position": {
                 "top": 150,
                 "left": 150
@@ -628,7 +628,7 @@
             "annotation": "Keep the LLM values that pass the checks and merge them into the rule ELN.",
             "tool_state": "{\"__page__\": 0}",
             "tool_id": "nexus_eln_llm_merge",
-            "tool_version": "0.5.0",
+            "tool_version": "0.6.0",
             "position": {
                 "top": 180,
                 "left": 180
